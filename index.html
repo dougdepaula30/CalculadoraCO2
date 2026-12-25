@@ -69,8 +69,8 @@
                 </div>
             </section>
 
-            <section class="form-section">
-                <h2 class="section-title">Modo de Transporte</h2>
+            <fieldset class="form-section">
+                <legend class="section-title">Modo de Transporte</legend>
                 
                 <div class="transport-grid">
                     <div class="transport-option">
@@ -83,7 +83,7 @@
                             required
                         >
                         <label for="bicycle" class="transport-label">
-                            <span class="transport-icon">🚴</span>
+                            <span class="transport-icon" aria-hidden="true">🚴</span>
                             <span class="transport-name">Bicicleta</span>
                         </label>
                     </div>
@@ -97,7 +97,7 @@
                             class="transport-radio"
                         >
                         <label for="car" class="transport-label">
-                            <span class="transport-icon">🚗</span>
+                            <span class="transport-icon" aria-hidden="true">🚗</span>
                             <span class="transport-name">Carro</span>
                         </label>
                     </div>
@@ -111,7 +111,7 @@
                             class="transport-radio"
                         >
                         <label for="bus" class="transport-label">
-                            <span class="transport-icon">🚌</span>
+                            <span class="transport-icon" aria-hidden="true">🚌</span>
                             <span class="transport-name">Ônibus</span>
                         </label>
                     </div>
@@ -125,24 +125,24 @@
                             class="transport-radio"
                         >
                         <label for="truck" class="transport-label">
-                            <span class="transport-icon">🚚</span>
+                            <span class="transport-icon" aria-hidden="true">🚚</span>
                             <span class="transport-name">Caminhão</span>
                         </label>
                     </div>
                 </div>
-            </section>
+            </fieldset>
 
             <button type="submit" class="btn btn--primary">Calcular Emissão</button>
         </form>
 
         <!-- Seção de Carregamento -->
-        <div id="loading" class="loading hidden">
+        <div id="loading" class="loading hidden" role="status" aria-live="polite">
             <div class="spinner"></div>
             <p>Calculando emissões...</p>
         </div>
 
         <!-- Seção de Resultados -->
-        <section id="results" class="results hidden">
+        <section id="results" class="results hidden" aria-live="polite">
             <h2 class="section-title">Resultado da Emissão</h2>
             <div id="results-content" class="results-content"></div>
         </section>
@@ -176,3 +176,4 @@
     <script src="js/app.js"></script>
 </body>
 </html>
+
