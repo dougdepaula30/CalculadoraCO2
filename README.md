@@ -1,5 +1,7 @@
 # 🌿 Calculadora de Emissão de CO₂
 
+Projeto de estudo baseado no trabalho de Leonardo Oliveira (Bootcamp GitHub Copilot DIO), com adaptações de acessibilidade de Douglas Gonçalves de Paula.
+
 Uma aplicação web moderna e responsiva para calcular a quantidade de dióxido de carbono emitida em viagens, comparar diferentes modos de transporte e descobrir como contribuir para um planeta mais sustentável.
 
 **Desenvolvido para o Bootcamp de GitHub Copilot - DIO**
